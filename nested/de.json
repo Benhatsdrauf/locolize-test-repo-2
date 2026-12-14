@@ -1,0 +1,30 @@
+{
+  "dashboard": {
+    "title": "Übersicht",
+    "header": {
+      "greeting": "Willkommen zurück, {name}",
+      "subtitle": "Das ist passiert, während du weg warst"
+    },
+    "stats": {
+      "projects": "Projekte",
+      "members": "Mitglieder"
+    }
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "profile": {
+      "name": "Name",
+      "email": "E-Mail-Adresse",
+      "save": "Änderungen speichern"
+    },
+    "danger": {
+      "delete_account": "Konto löschen",
+      "delete_warning": "Das kann nicht rückgängig gemacht werden."
+    }
+  },
+  "nav": {
+    "home": "Startseite",
+    "projects": "Projekte",
+    "sign_out": "Abmelden"
+  }
+}
