@@ -1,0 +1,31 @@
+{
+  "dashboard": {
+    "title": "Dashboard",
+    "header": {
+      "greeting": "Welcome back, {name}",
+      "subtitle": "Here's what happened while you were away"
+    },
+    "stats": {
+      "projects": "Projects",
+      "members": "Members",
+      "translations": "Translations"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "profile": {
+      "name": "Name",
+      "email": "Email address",
+      "save": "Save changes"
+    },
+    "danger": {
+      "delete_account": "Delete account",
+      "delete_warning": "This can't be undone."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "sign_out": "Sign out"
+  }
+}
