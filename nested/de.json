@@ -1,30 +1,30 @@
 {
   "dashboard": {
-    "title": "Übersicht",
     "header": {
       "greeting": "Willkommen zurück, {name}",
-      "subtitle": "Das ist passiert, während du weg warst"
+      "subtitle": "Das ist passiert, während du weg warst test"
     },
     "stats": {
-      "projects": "Projekte",
-      "members": "Mitglieder"
-    }
-  },
-  "settings": {
-    "title": "Einstellungen",
-    "profile": {
-      "name": "Name",
-      "email": "E-Mail-Adresse",
-      "save": "Änderungen speichern"
+      "members": "Mitglieder",
+      "projects": "Projekte"
     },
-    "danger": {
-      "delete_account": "Konto löschen",
-      "delete_warning": "Das kann nicht rückgängig gemacht werden."
-    }
+    "title": "Übersicht"
   },
   "nav": {
     "home": "Startseite",
     "projects": "Projekte",
     "sign_out": "Abmelden"
+  },
+  "settings": {
+    "danger": {
+      "delete_account": "Konto löschen",
+      "delete_warning": "Das kann nicht rückgängig gemacht werden."
+    },
+    "profile": {
+      "email": "E-Mail-Adresse",
+      "name": "Name",
+      "save": "Änderungen speichern"
+    },
+    "title": "Einstellungen"
   }
 }
